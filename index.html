@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог товаров</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="container">
+<h1>Каталог товаров</h1>
+<section class="controls" aria-label="Поиск, фильтр и сортировка">
+<div class="field"><label for="searchInput">Поиск по названию</label><input id="searchInput" type="search" placeholder="Введите название товара"></div>
+<div class="field"><label for="categoryFilter">Категория</label><select id="categoryFilter"><option value="Все">Все</option></select></div>
+<div class="field"><label for="priceSort">Сортировка по цене</label><select id="priceSort"><option value="default">Без сортировки</option><option value="asc">По возрастанию</option><option value="desc">По убыванию</option></select></div>
+</section>
+<section id="productList" class="product-list" aria-label="Список товаров"></section>
+<p id="emptyMessage" class="empty-message hidden">Товары не найдены</p>
+</main>
+</body>
+</html>
